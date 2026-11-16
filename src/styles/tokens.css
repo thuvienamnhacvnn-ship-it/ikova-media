@@ -1,0 +1,33 @@
+:root {
+  /* Palette — theo spec */
+  --ink-0: #050807;      /* đen sâu */
+  --ink-1: #080d0b;      /* đen xanh */
+  --ink-2: #111b17;      /* xanh than */
+  --ink-3: #19251f;      /* xanh rêu đen */
+  --glass: #27372e;      /* kính khói */
+  --lift: #35463c;       /* bề mặt nâng */
+  --sage: #95b6a2;       /* sage dịu */
+  --cream: #e7e6dc;      /* chữ kem */
+  --gold: #c7aa71;       /* champagne gold */
+  --sage-a: rgba(149, 182, 162, 0.16);
+  --sage-b: rgba(149, 182, 162, 0.32);
+  --edge: rgba(231, 230, 220, 0.10);
+  --edge-hi: rgba(231, 230, 220, 0.22);
+
+  /* Type */
+  --serif: "Newsreader", "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.2, 1);
+  --t-hover: 240ms;
+  --t-content: 520ms;
+  --t-portal: 950ms;
+
+  /* Layout */
+  --gutter: clamp(16px, 2.6vw, 44px);
+  --radius: 18px;
+  --radius-sm: 12px;
+}

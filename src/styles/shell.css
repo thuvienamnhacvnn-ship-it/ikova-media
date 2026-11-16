@@ -1,0 +1,113 @@
+/* ================= Trang chủ ================= */
+.home-wrap { position: fixed; inset: 0; z-index: 1; will-change: opacity; }
+.home { position: absolute; inset: 0; overflow: hidden; --px: 0; --py: 0; background:
+  radial-gradient(120% 90% at 50% 50%, var(--ink-3) 0%, var(--ink-1) 55%, var(--ink-0) 100%); }
+.home[hidden] { display: none; }
+.home-bg { position: absolute; inset: 0; }
+
+.portal {
+  position: absolute; inset: 0; display: block; outline: none; cursor: pointer;
+  --ax: 50%; --ay: 50%;
+  transition: opacity var(--t-portal) var(--ease-io), filter var(--t-hover) var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+.portal-sheen { position: absolute; inset: 0; opacity: 0; pointer-events: none;
+  background: radial-gradient(70% 70% at 50% 50%, rgba(149,182,162,.16), transparent 70%);
+  transition: opacity var(--t-hover) var(--ease); }
+.portal:hover .portal-sheen, .portal:focus-visible .portal-sheen, .portal.is-sel .portal-sheen { opacity: 1; }
+.portal:focus-visible { box-shadow: none; }
+.portal:focus-visible .portal-label b { text-decoration: underline; text-underline-offset: 8px; text-decoration-color: var(--sage); }
+.home.is-open .portal.is-dim { opacity: .35; }
+
+.portal-art {
+  position: absolute; pointer-events: none;
+  --par: 14;
+  transform: translate3d(calc(var(--px) * var(--par) * -1px), calc(var(--py) * var(--par) * -1px), 0) scale(1);
+  transition: transform 420ms var(--ease), filter var(--t-hover) var(--ease);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 40%, transparent 96%);
+          mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 40%, transparent 96%);
+}
+.portal:hover .portal-art, .portal:focus-visible .portal-art, .portal.is-sel .portal-art { transform: translate3d(calc(var(--px) * var(--par) * -1px), calc(var(--py) * var(--par) * -1px), 0) scale(1.05); filter: brightness(1.14) saturate(1.05); }
+.portal-media { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: screen; }
+.portal-print .portal-art, .portal-design .portal-art { --par: 10; }
+.portal-design .portal-media { object-fit: cover; }
+.kenburns { animation: kb 26s ease-in-out infinite alternate; }
+@keyframes kb { from { transform: scale(1) translate3d(0,0,0); } to { transform: scale(1.06) translate3d(-1.2%, -1%, 0); } }
+
+.portal-label {
+  position: absolute; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 14px; pointer-events: none; white-space: nowrap;
+  font-family: var(--sans); font-weight: 500; letter-spacing: .06em; font-size: clamp(18px, 2.05vw, 38px); color: var(--cream);
+  transition: color var(--t-hover) var(--ease), transform var(--t-hover) var(--ease);
+}
+.portal-label b { font-weight: 500; padding-left: 14px; border-left: 1px solid var(--edge-hi); line-height: 1.1; }
+.portal:hover .portal-label, .portal:focus-visible .portal-label, .portal.is-sel .portal-label { color: #fff; }
+.portal-play { width: 36px; height: 36px; flex: none; border-radius: 50%; border: 1px solid var(--edge-hi); display: grid; place-items: center;
+  background: rgba(8,13,11,.5); transition: border-color var(--t-hover) var(--ease), background var(--t-hover) var(--ease); }
+.portal-play svg { width: 14px; height: 14px; fill: var(--sage); }
+.portal:hover .portal-play, .portal:focus-visible .portal-play, .portal.is-sel .portal-play { border-color: var(--sage); background: rgba(149,182,162,.2); }
+
+.home-lines { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+.core {
+  position: absolute; pointer-events: none; border-radius: 22px; display: grid; place-items: center; padding: 3% 4%;
+  background: linear-gradient(180deg, rgba(31,46,38,.78), rgba(10,17,14,.88));
+  border: 1px solid rgba(231,230,220,.2);
+  box-shadow: inset 0 1px 0 rgba(231,230,220,.18), inset 0 -40px 60px -30px rgba(199,170,113,.16), 0 0 0 1px rgba(5,8,7,.8), 0 30px 80px rgba(0,0,0,.6);
+}
+.core img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 6px 18px rgba(0,0,0,.55)); }
+.core-rim { position: absolute; left: 12%; right: 12%; bottom: -1px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .85; }
+
+/* mobile / dọc: nhãn trái-phải dựng đứng, vẫn đủ bốn hướng quanh lõi */
+.home.is-portrait .portal-label { font-size: 15px; gap: 10px; }
+.home.is-portrait .portal-label b { padding-left: 10px; }
+.home.is-portrait .portal-play { width: 28px; height: 28px; }
+.home.is-portrait .portal-label.is-vertical { flex-direction: column-reverse; writing-mode: vertical-rl; gap: 10px; transform: translate(-50%, -50%); }
+.home.is-portrait .portal-label.is-vertical.is-webapp { transform: translate(-50%, -50%) rotate(180deg); flex-direction: column; }
+.home.is-portrait .portal-label.is-vertical b { border-left: 0; padding-left: 0; }
+.home.is-portrait .portal-label.is-vertical .portal-play { writing-mode: horizontal-tb; }
+.home.is-portrait .portal-label.is-vertical.is-webapp .portal-play { transform: rotate(180deg); }
+
+/* ================= Overlay trang chuyên ngành ================= */
+.overlay { position: fixed; inset: 0; z-index: 5; background: var(--ink-1); will-change: clip-path; }
+.overlay-fallback { position: absolute; inset: 0; background: var(--ink-1); }
+.page { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden;
+  background: radial-gradient(120% 90% at 20% 0%, var(--ink-3) 0%, var(--ink-1) 55%, var(--ink-0) 100%); }
+.page-head { position: relative; z-index: 4; display: flex; align-items: center; gap: 18px; height: 78px; padding: 0 var(--gutter); flex: none;
+  border-bottom: 1px solid var(--edge); background: linear-gradient(180deg, rgba(5,8,7,.82), rgba(5,8,7,.55)); }
+.page-logo img { height: 46px; width: auto; }
+.page-sep { width: 1px; height: 30px; background: var(--edge-hi); }
+.page-spacer { flex: 1; }
+.page-close { min-height: 46px; }
+.page-close span { font-size: 18px; line-height: 1; letter-spacing: 0; }
+.page-scroll { position: relative; z-index: 1; flex: 1; overflow-y: auto; overflow-x: hidden; scroll-behavior: smooth; overscroll-behavior: contain; outline: none;
+  scrollbar-width: thin; scrollbar-color: var(--lift) transparent; }
+.page-main { position: relative; min-height: 100%; }
+
+/* nhập cảnh theo nhịp: đặt class "rv" + style={{"--i": n}} */
+.rv { opacity: 0; }
+.overlay[data-ready="1"] .rv { animation: rv-in var(--t-content) var(--ease) both; animation-delay: calc(var(--i, 0) * 70ms + 80ms); }
+@keyframes rv-in { from { opacity: 0; transform: translate3d(0, 22px, 0); } to { opacity: 1; transform: none; } }
+
+/* ================= Modal ================= */
+.modal-scrim { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 18px; background: rgba(2,4,3,.72); animation: fade 260ms var(--ease) both; }
+.modal { position: relative; width: min(1040px, 100%); max-height: min(88vh, 860px); overflow: auto; padding: clamp(18px, 3vw, 36px); outline: none; animation: pop 420ms var(--ease) both; background: linear-gradient(180deg, #1b2923, #0e1612); }
+.modal-x { position: absolute; top: 12px; right: 14px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--edge-hi); background: rgba(5,8,7,.6); font-size: 24px; line-height: 1; z-index: 2; }
+.modal-x:hover { border-color: var(--sage); }
+@keyframes fade { from { opacity: 0; } }
+@keyframes pop { from { opacity: 0; transform: translate3d(0, 18px, 0) scale(.985); } }
+
+/* ================= Tạm dừng chuyển động ================= */
+.motion-toggle { position: fixed; left: 14px; bottom: 14px; z-index: 60; display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 14px 0 12px; border-radius: 999px;
+  border: 1px solid var(--edge); background: rgba(5,8,7,.62); font-family: var(--mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: rgba(231,230,220,.8);
+  transition: border-color var(--t-hover) var(--ease); }
+.motion-toggle svg { width: 14px; height: 14px; fill: var(--sage); }
+.motion-toggle:hover { border-color: var(--sage); }
+
+@media (max-width: 760px) {
+  .page-head { height: 64px; gap: 12px; }
+  .page-logo img { height: 34px; }
+  .page-sep, .page-tag { display: none; }
+  .page-close { padding: 0 16px; min-height: 44px; }
+  .motion-toggle span { display: none; }
+  .motion-toggle { padding: 0 12px; }
+}
+.motion-toggle.is-inline { position: static; min-height: 44px; }
