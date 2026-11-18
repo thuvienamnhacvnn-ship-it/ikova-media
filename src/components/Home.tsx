@@ -40,6 +40,7 @@ export default function Home({ geo, selected, covered, onOpen }: Props) {
   return (
     <nav ref={root} className={`home${selected ? " is-open" : ""}${portrait ? " is-portrait" : ""}`} hidden={covered} aria-label="iKova disciplines" data-home>
       <div className="home-bg" aria-hidden="true">
+        <img className="home-bg-img" src="/assets/img/home-bg.jpg" alt="" draggable={false} />
         <Contours seed={3} opacity={0.55} />
       </div>
 

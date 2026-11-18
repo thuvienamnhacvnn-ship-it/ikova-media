@@ -171,3 +171,4 @@
   .pr-tile-t { gap: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .fx-foil i { animation: none; transform: translate3d(150%, 0, 0); } }
+.page-print .page-main::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .06; mix-blend-mode: overlay; background: url("/assets/img/paper-texture.jpg") center / 520px repeat; }

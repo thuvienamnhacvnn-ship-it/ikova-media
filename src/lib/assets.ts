@@ -25,9 +25,9 @@ export const ASSETS = {
   mk: [1, 2, 3, 4, 5, 6].map((i) => img(`mk-${i}.jpg`)),
   // video loop portal trang chủ (muted, loop, playsInline)
   video: {
-    marketing: { src: vid("portal-marketing.mp4"), poster: img("core-torus.png") },
-    webapp: { src: vid("portal-webapp.mp4"), poster: img("web-glass.png") },
-    print: { src: vid("portal-print.mp4"), poster: img("print-hero.jpg") },
-    design: { src: vid("portal-design.mp4"), poster: img("arch-night.jpg") },
+    marketing: { src: vid("portal-marketing.mp4"), poster: img("portal-marketing-poster.jpg") },
+    webapp: { src: vid("portal-webapp.mp4"), poster: img("portal-webapp-poster.jpg") },
+    print: { src: vid("portal-print.mp4"), poster: img("portal-print-poster.jpg") },
+    design: { src: vid("portal-design.mp4"), poster: img("portal-design-poster.jpg") },
   },
 } as const;
