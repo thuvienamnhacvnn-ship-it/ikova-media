@@ -1,0 +1,134 @@
+{
+ "Video quảng cáo món ăn": [
+  {
+   "img": "/assets/studio/video-1.jpg",
+   "name": "Bếp lửa",
+   "desc": "Khung mở đầu: đầu bếp xóc chảo lửa"
+  },
+  {
+   "img": "/assets/studio/video-2.jpg",
+   "name": "Nước dùng",
+   "desc": "Cận cảnh rót nước dùng nóng"
+  },
+  {
+   "img": "/assets/studio/video-3.jpg",
+   "name": "Chấm sushi",
+   "desc": "Cận cảnh món chạm vào nước chấm"
+  },
+  {
+   "img": "/assets/studio/video-4.jpg",
+   "name": "Bàn tiệc",
+   "desc": "Khách nâng ly dưới đèn ấm"
+  }
+ ],
+ "Chụp ảnh món ăn": [
+  {
+   "img": "/assets/studio/mon-1.jpg",
+   "name": "Phở bò",
+   "desc": "Ánh sáng nghiêng, nền tối"
+  },
+  {
+   "img": "/assets/studio/mon-2.jpg",
+   "name": "Sushi",
+   "desc": "Đĩa đá đen, màu cá tươi"
+  },
+  {
+   "img": "/assets/studio/mon-3.jpg",
+   "name": "Bún chả",
+   "desc": "Chụp từ trên xuống trên bàn gỗ"
+  },
+  {
+   "img": "/assets/studio/mon-4.jpg",
+   "name": "Đồ uống",
+   "desc": "Nền quầy bar, giọt nước trên ly"
+  }
+ ],
+ "Biển hiệu 3D & logo nổi": [
+  {
+   "img": "/assets/studio/bien3d-1.jpg",
+   "name": "Lotus Garden",
+   "desc": "Logo nổi inox vàng trên tường đá"
+  },
+  {
+   "img": "/assets/studio/bien3d-2.jpg",
+   "name": "Sakura",
+   "desc": "Chữ nổi gỗ trên tường lam"
+  },
+  {
+   "img": "/assets/studio/bien3d-3.jpg",
+   "name": "Bella Nails",
+   "desc": "Chữ nổi mica, đèn hắt phía sau"
+  },
+  {
+   "img": "/assets/studio/bien3d-4.jpg",
+   "name": "Koi House",
+   "desc": "Huy hiệu kim loại dập nổi sau quầy"
+  }
+ ],
+ "Biển hiệu mặt tiền": [
+  {
+   "img": "/assets/studio/bien-1.jpg",
+   "name": "Pho Corner",
+   "desc": "Biển hộp mặt tiền nhà hàng"
+  },
+  {
+   "img": "/assets/studio/bien-2.jpg",
+   "name": "Blumen Mara",
+   "desc": "Biển vẫy treo ngang"
+  },
+  {
+   "img": "/assets/studio/bien-3.jpg",
+   "name": "Nail Atelier",
+   "desc": "Chữ nổi và decal kính"
+  },
+  {
+   "img": "/assets/studio/bien-4.jpg",
+   "name": "Cafe Linde",
+   "desc": "Bảng đứng trước quán"
+  }
+ ],
+ "Cắt CNC trang trí nhà hàng": [
+  {
+   "img": "/assets/studio/cnc-1.jpg",
+   "name": "Vách hoa sen",
+   "desc": "Vách ngăn gỗ cắt CNC giữa các bàn"
+  },
+  {
+   "img": "/assets/studio/cnc-2.jpg",
+   "name": "Trần lam sóng",
+   "desc": "Lam gỗ lượn sóng có đèn"
+  },
+  {
+   "img": "/assets/studio/cnc-3.jpg",
+   "name": "Tranh nhiều lớp",
+   "desc": "Phong cảnh ghép lớp có đèn hắt"
+  },
+  {
+   "img": "/assets/studio/cnc-4.jpg",
+   "name": "Vách tre đồng",
+   "desc": "Tấm kim loại cắt hoạ tiết tre"
+  }
+ ],
+ "Thiết kế nội thất nhà hàng & tiệm nail": [
+  {
+   "img": "/assets/studio/noithat-1.jpg",
+   "name": "Nhà hàng Việt",
+   "desc": "Gỗ, mây tre, đèn lồng"
+  },
+  {
+   "img": "/assets/studio/noithat-2.jpg",
+   "name": "Quầy sushi",
+   "desc": "Phong cách Nhật tối giản"
+  },
+  {
+   "img": "/assets/studio/noithat-3.jpg",
+   "name": "Tiệm nail",
+   "desc": "Tông kem và đồng, dãy bàn làm móng"
+  },
+  {
+   "img": "/assets/studio/noithat-4.jpg",
+   "name": "Khu pedicure",
+   "desc": "Tường cây và đèn ấm"
+  }
+ ]
+}

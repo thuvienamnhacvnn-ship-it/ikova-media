@@ -1,16 +1,16 @@
 :root {
   /* Palette — theo spec */
-  --ink-0: #050807;      /* đen sâu */
-  --ink-1: #080d0b;      /* đen xanh */
-  --ink-2: #111b17;      /* xanh than */
-  --ink-3: #19251f;      /* xanh rêu đen */
-  --glass: #27372e;      /* kính khói */
-  --lift: #35463c;       /* bề mặt nâng */
-  --sage: #95b6a2;       /* sage dịu */
+  --ink-0: #09090a;      /* đen sâu */
+  --ink-1: #0f0f11;      /* đen xanh */
+  --ink-2: #171719;      /* xanh than */
+  --ink-3: #202023;      /* xanh rêu đen */
+  --glass: #2a2a2e;      /* kính khói */
+  --lift: #3a3a40;       /* bề mặt nâng */
+  --sage: #e9d9ad;       /* sage dịu */
   --cream: #e7e6dc;      /* chữ kem */
   --gold: #c7aa71;       /* champagne gold */
-  --sage-a: rgba(149, 182, 162, 0.16);
-  --sage-b: rgba(149, 182, 162, 0.32);
+  --sage-a: rgba(233, 217, 173, 0.16);
+  --sage-b: rgba(233, 217, 173, 0.32);
   --edge: rgba(231, 230, 220, 0.10);
   --edge-hi: rgba(231, 230, 220, 0.22);
 

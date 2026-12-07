@@ -1,0 +1,89 @@
+/* ===== Thanh điều hướng toàn hệ (01/12): logo | thanh chuyển 4 nền tảng liền khối | nhóm nút cùng cỡ.
+   Nút nhìn trực diện: không bóng đổ; chỉ khi ấn mới lõm + đổi màu (luật nằm ở tech.css). ===== */
+.gh {
+  --gh-h: 42px;
+  position: relative; z-index: 6; flex: none;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "logo tabs end"; align-items: center; column-gap: 20px;
+  min-height: 72px; padding: 0 20px;
+  background: linear-gradient(180deg, #17161a, #0d0c0f);
+  border-bottom: 1px solid #2c261b;
+}
+/* vạch kim loại mảnh dưới chân thanh */
+.gh::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: linear-gradient(90deg, transparent 4%, #6e5b37 22%, #e4cf9c 50%, #6e5b37 78%, transparent 96%); }
+
+.gh-logo { grid-area: logo; display: flex; align-items: center; height: 44px; padding-right: 20px; border-right: 1px solid #2f2a20; }
+.gh-logo img { height: 42px; width: auto; display: block; }
+
+.gh-tabs {
+  position: relative; grid-area: tabs; justify-self: center; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, max-content);
+  gap: 4px; min-width: 0; max-width: 100%; padding: 4px;
+  border: 1px solid #342d1f; border-radius: 12px; background: #08080a;
+}
+.gh-tabs a {
+  display: flex; align-items: center; gap: 10px; min-width: 0; height: 46px; padding: 0 clamp(10px, 1.15vw, 18px);
+  border: 1px solid transparent; border-radius: 9px; text-decoration: none; color: #cfc8b4;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, scale 150ms ease, box-shadow 150ms ease;
+}
+.gh-tabs svg { width: 20px; height: 20px; flex: none; fill: none; stroke: #b99a5c; stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+.gh-tabs span { display: flex; flex-direction: column; gap: 3px; min-width: 0; white-space: nowrap; }
+.gh-tabs b { overflow: hidden; text-overflow: ellipsis; font: 600 13.5px/1.15 var(--sans); letter-spacing: .005em; }
+.gh-tabs small { overflow: hidden; text-overflow: ellipsis; font: 400 12px/1.1 var(--sans); color: #8f8975; }
+.gh-tabs a:hover { color: #fff3d2; background: #1a181b; border-color: #3d3524; }
+.gh-tabs a.on { color: #171006; background: linear-gradient(180deg, #ead39b, #c4a05a); border-color: #f3dfaa; box-shadow: inset 0 1px 0 #fff6dc, inset 0 -2px 0 #0000002e; }
+.gh-tabs a.on svg { stroke: #2a1d08; }
+.gh-tabs a.on small { color: #4d3a17; }
+.gh-tabs a:active { scale: .972; color: #fff3d2; background: #6b4c1c; border-color: #f1d89c; box-shadow: var(--key-sunk); transition-duration: 50ms; }
+.gh-tabs a:active svg { stroke: #fff3d2; }
+.gh-tabs a:active small { color: #f1d89c; }
+.gh-tabs a:focus-visible { outline: 2px solid #f3d9a1; outline-offset: 2px; }
+
+.gh-end { grid-area: end; justify-self: end; display: flex; align-items: center; gap: 8px; }
+body .gh .gh-end > button {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  height: var(--gh-h); min-height: var(--gh-h); min-width: var(--gh-h); margin: 0; padding: 0 14px;
+  position: static; border: 1px solid #3b3322; border-radius: 9px;
+  background: linear-gradient(180deg, #222025, #151418); color: #e9e3cf; font: 600 13px/1 var(--sans); letter-spacing: 0; white-space: nowrap; cursor: pointer;
+}
+body .gh .gh-end > button:hover { border-color: #b99a5c; }
+body .gh .gh-end > :is(.motion-toggle, .gh-home) { width: var(--gh-h); padding: 0; }
+body .gh .gh-end > .motion-toggle span:not([aria-hidden]) { display: none; }
+body .gh .gh-end svg { width: 18px; height: 18px; flex: none; fill: none; stroke: #d9bd7e; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.gh .agent-launch kbd { padding: 3px 6px; border: 1px solid #463d28; border-radius: 5px; background: #0c0b0e; color: #a9a28c; font: 500 11px/1 var(--mono); }
+body .gh .gh-end > .gh-order { padding: 0 22px; border-color: #f3dfaa; background: linear-gradient(180deg, #ead39b, #c4a05a); color: #171006; font-weight: 700; font-size: 14px; }
+body .gh .gh-end > .gh-order:hover { border-color: #fff3d2; }
+body .gh .gh-end > :is(button, .gh-order):is(:active, [data-pressed]) { background: #6b4c1c !important; color: #fff3d2 !important; }
+body .gh .gh-end > :is(button):is(:active, [data-pressed]) svg { stroke: #fff3d2; }
+
+/* nút đặt hàng ở chân trang lớn (dùng chung tên lớp với nút trên header) */
+.bf-top .gh-order { min-height: 46px; padding: 0 24px; border: 1px solid #f3dfaa; border-radius: 9px; background: linear-gradient(180deg, #ead39b, #c4a05a); color: #171006; font: 700 14px/1.2 var(--sans); cursor: pointer; }
+
+/* khổ vừa: bỏ dòng phụ và phím tắt để vẫn nằm một hàng */
+@media (max-width: 1440px) { .gh .agent-launch kbd { display: none; } }
+@media (max-width: 1340px) {
+  .gh { column-gap: 12px; padding: 0 12px; }
+  .gh-logo { padding-right: 12px; }
+  .gh-tabs small { display: none; }
+  .gh-tabs a { gap: 8px; height: 40px; padding: 0 11px; }
+}
+/* hẹp hơn nữa: 4 nền tảng xuống hàng riêng */
+@media (max-width: 1239px) {
+  .gh { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "logo end" "tabs tabs"; row-gap: 0; }
+  .gh-logo, .gh-end { margin: 8px 0; }
+  .gh-tabs { justify-self: stretch; grid-auto-columns: minmax(max-content, 1fr); margin-bottom: 8px; overflow-x: auto; scrollbar-width: none; }
+  .gh-tabs a { justify-content: center; }
+}
+@media (max-width: 640px) {
+  .gh { padding: 0 10px; column-gap: 8px; }
+  .gh-logo { padding: 0; border: 0; }
+  .gh-logo img { height: 30px; }
+  .gh-end { gap: 6px; }
+  body .gh .gh-end > .agent-launch { width: var(--gh-h); padding: 0; }
+  .gh .agent-launch span { display: none; }
+  body .gh .gh-end > .gh-order { padding: 0 12px; font-size: 13px; }
+}
+/* thanh tab phải cuộn ngang: mép mờ dần báo còn cuộn được; đệm hai đầu để tab đầu/cuối không nằm dưới lớp mờ */
+@media (max-width: 740px) {
+  .gh-tabs { grid-auto-columns: max-content; justify-content: start; padding-inline: 20px; scroll-padding-inline: 20px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent); mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent); }
+  .gh-tabs::after { content: ""; width: 16px; }
+}
+@media (max-width: 380px) { body .gh .gh-end > .motion-toggle { display: none; } }

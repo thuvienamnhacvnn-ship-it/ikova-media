@@ -10,6 +10,7 @@ function apply() {
   if (typeof document === "undefined") return;
   document.body.classList.toggle("motion-paused", paused || !!mq?.matches);
 }
+apply();
 mq?.addEventListener?.("change", () => { apply(); emit(); });
 
 export const motionStore = {

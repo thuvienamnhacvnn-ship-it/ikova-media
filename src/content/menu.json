@@ -1,0 +1,249 @@
+[
+ {
+  "code": "sora-ca-chep",
+  "brand": "SoRa",
+  "service": "Menu gốc khắc",
+  "desc": "Gỗ vân tối, cá chép và sen khắc nổi, góc đồng",
+  "img": "/assets/menu/sora-ca-chep.jpg",
+  "w": 621,
+  "h": 580,
+  "book": {
+   "front": "/assets/menu/3d/sora-ca-chep-truoc.webp",
+   "back": "/assets/menu/3d/sora-ca-chep-sau.webp",
+   "left": "/assets/menu/3d/sora-ca-chep-trang-trai.webp",
+   "right": "/assets/menu/3d/sora-ca-chep-trang-phai.webp",
+   "ratio": 0.988,
+   "page": 0.75,
+   "spine": {
+    "img": "/assets/menu/3d/sora-ca-chep-gay.webp",
+    "top": 0.0014,
+    "h": 0.9986
+   },
+   "edge": {
+    "top": 0.0041,
+    "h": 0.9891
+   }
+  }
+ },
+ {
+  "code": "tre-xanh",
+  "brand": "Tre Xanh",
+  "service": "Menu gốc khắc",
+  "desc": "Gỗ sáng khắc laser, nan tre, viền đồng cong",
+  "img": "/assets/menu/tre-xanh.jpg",
+  "w": 621,
+  "h": 703,
+  "book": {
+   "front": "/assets/menu/3d/tre-xanh-truoc.webp",
+   "back": "/assets/menu/3d/tre-xanh-sau.webp",
+   "left": "/assets/menu/3d/tre-xanh-trang-trai.webp",
+   "right": "/assets/menu/3d/tre-xanh-trang-phai.webp",
+   "ratio": 0.691,
+   "page": 0.75,
+   "spine": {
+    "img": "/assets/menu/3d/tre-xanh-gay.webp",
+    "top": 0.001,
+    "h": 0.999
+   },
+   "edge": {
+    "top": 0.1576,
+    "h": 0.8424
+   }
+  }
+ },
+ {
+  "code": "moc-an",
+  "brand": "Mộc An",
+  "service": "Menu da logo 3D",
+  "desc": "Da nâu, huy hiệu gỗ viền đồng, khoá cài",
+  "img": "/assets/menu/moc-an.jpg",
+  "w": 621,
+  "h": 662,
+  "book": {
+   "front": "/assets/menu/3d/moc-an-truoc.webp",
+   "back": "/assets/menu/3d/moc-an-sau.webp",
+   "left": "/assets/menu/3d/moc-an-trang-trai.webp",
+   "right": "/assets/menu/3d/moc-an-trang-phai.webp",
+   "ratio": 0.722,
+   "page": 0.75,
+   "spine": {
+    "img": "/assets/menu/3d/moc-an-gay.webp",
+    "top": 0.0031,
+    "h": 0.9958
+   },
+   "edge": {
+    "top": 0.0573,
+    "h": 0.8833
+   }
+  }
+ },
+ {
+  "code": "mizumi",
+  "brand": "Mizumi",
+  "service": "Menu da logo 3D",
+  "desc": "Da đen, cá koi nổi, sóng đồng, bìa vát góc",
+  "img": "/assets/menu/mizumi.jpg",
+  "w": 621,
+  "h": 703,
+  "book": {
+   "front": "/assets/menu/3d/mizumi-truoc.webp",
+   "back": "/assets/menu/3d/mizumi-sau.webp",
+   "left": "/assets/menu/3d/mizumi-trang-trai.webp",
+   "right": "/assets/menu/3d/mizumi-trang-phai.webp",
+   "ratio": 0.51,
+   "page": 0.75,
+   "spine": {
+    "img": "/assets/menu/3d/mizumi-gay.webp",
+    "top": 0.0839,
+    "h": 0.8271
+   },
+   "edge": {
+    "top": 0.0859,
+    "h": 0.82
+   }
+  }
+ },
+ {
+  "code": "sora-den",
+  "brand": "SoRa",
+  "service": "Menu da và gỗ",
+  "desc": "Da đen phối gỗ, dải xà cừ, bìa ngang",
+  "img": "/assets/menu/sora-den.jpg",
+  "w": 802,
+  "h": 459,
+  "book": {
+   "front": "/assets/menu/3d/sora-den-truoc.webp",
+   "back": "/assets/menu/3d/sora-den-sau.webp",
+   "left": "/assets/menu/3d/sora-den-trang-trai.webp",
+   "right": "/assets/menu/3d/sora-den-trang-phai.webp",
+   "ratio": 2.345,
+   "page": 0.75,
+   "spine": {
+    "img": "/assets/menu/3d/sora-den-gay.webp",
+    "top": 0.0,
+    "h": 1.0
+   },
+   "edge": {
+    "top": 0.0042,
+    "h": 0.9896
+   }
+  }
+ },
+ {
+  "code": "huong-viet",
+  "brand": "Hương Việt",
+  "service": "Menu gốc khắc",
+  "desc": "Bìa bát giác, sen nổi, sóng khắc",
+  "img": "/assets/menu/huong-viet.jpg",
+  "w": 582,
+  "h": 438
+ },
+ {
+  "code": "beef-house",
+  "brand": "Beef House",
+  "service": "Menu gốc khắc",
+  "desc": "Gỗ cháy, nẹp đồng, bìa dáng cao",
+  "img": "/assets/menu/beef-house.jpg",
+  "w": 621,
+  "h": 715
+ },
+ {
+  "code": "koi-garden",
+  "brand": "Koi Garden",
+  "service": "Menu gốc khắc",
+  "desc": "Gỗ óc chó, mảng tre cắt lộng",
+  "img": "/assets/menu/koi-garden.jpg",
+  "w": 712,
+  "h": 636
+ },
+ {
+  "code": "sora-hoa-dao",
+  "brand": "SoRa",
+  "service": "Menu khảm",
+  "desc": "Hoa đào khảm trai trên gỗ tối, khung đồng",
+  "img": "/assets/menu/sora-hoa-dao.jpg",
+  "w": 621,
+  "h": 527
+ },
+ {
+  "code": "rang-dong-chua",
+  "brand": "Rạng Đông",
+  "service": "Menu khảm",
+  "desc": "Hoa khảm trai, mái chùa và mặt trời đỏ",
+  "img": "/assets/menu/rang-dong-chua.jpg",
+  "w": 634,
+  "h": 459
+ },
+ {
+  "code": "sora-torii",
+  "brand": "SoRa",
+  "service": "Menu khảm",
+  "desc": "Cổng torii, góc bịt xà cừ, gỗ đen",
+  "img": "/assets/menu/sora-torii.jpg",
+  "w": 621,
+  "h": 539
+ },
+ {
+  "code": "oliva",
+  "brand": "Oliva Bistro",
+  "service": "Menu da logo 3D",
+  "desc": "Da nâu dập cảnh đồi ô liu, đỉnh vòm",
+  "img": "/assets/menu/oliva.jpg",
+  "w": 634,
+  "h": 615
+ },
+ {
+  "code": "rang-dong-do",
+  "brand": "Rạng Đông",
+  "service": "Menu da logo 3D",
+  "desc": "Da đỏ rượu, sen ép nổi, đường cong đồng",
+  "img": "/assets/menu/rang-dong-do.jpg",
+  "w": 621,
+  "h": 539
+ },
+ {
+  "code": "pho-an",
+  "brand": "Phở An",
+  "service": "Menu da logo 3D",
+  "desc": "Da đen, khung đồng uốn, dáng cao",
+  "img": "/assets/menu/pho-an.jpg",
+  "w": 724,
+  "h": 636
+ },
+ {
+  "code": "viet-fusion",
+  "brand": "Viet Fusion",
+  "service": "Menu da và gỗ",
+  "desc": "Gỗ phối đá nhám, đường cong đồng, tre",
+  "img": "/assets/menu/viet-fusion.jpg",
+  "w": 621,
+  "h": 662
+ },
+ {
+  "code": "tram-viet-tre",
+  "brand": "Trầm Việt",
+  "service": "Menu da và gỗ",
+  "desc": "Da nâu ghép gỗ khắc tre",
+  "img": "/assets/menu/tram-viet-tre.jpg",
+  "w": 621,
+  "h": 527
+ },
+ {
+  "code": "sora-kem",
+  "brand": "SoRa",
+  "service": "Menu da và gỗ",
+  "desc": "Da kem, dải xà cừ uốn, bìa ngang",
+  "img": "/assets/menu/sora-kem.jpg",
+  "w": 854,
+  "h": 438
+ },
+ {
+  "code": "tram-viet-dong",
+  "brand": "Trầm Việt",
+  "service": "Menu da và gỗ",
+  "desc": "Mặt đồng xước cắt lộng trên nền đá",
+  "img": "/assets/menu/tram-viet-dong.jpg",
+  "w": 802,
+  "h": 615
+ }
+]

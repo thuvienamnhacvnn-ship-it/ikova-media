@@ -18,44 +18,46 @@ export interface Geometry {
   art: Record<PortalId, { cx: number; cy: number; w: number; h: number }>;
 }
 
-export function computeGeometry(W: number, H: number): Geometry {
-  const portrait = W / H < 0.9;
-  const cw = portrait ? Math.min(W * 0.52, 320) : Math.min(Math.max(W * 0.346, 360), 760);
-  const ch = portrait ? Math.min(H * 0.2, 190) : Math.min(Math.max(H * 0.25, 170), 330);
-  const cx = W / 2;
-  const cy = H / 2;
-  const l = cx - cw / 2, r = cx + cw / 2, t = cy - ch / 2, b = cy + ch / 2;
-
-  const regions: Record<PortalId, Pt[]> = {
-    marketing: [[0, 0], [W, 0], [r, t], [l, t]],
-    webapp: [[0, H], [0, 0], [l, t], [l, b]],
-    print: [[W, 0], [W, H], [r, b], [r, t]],
-    design: [[W, H], [0, H], [l, b], [r, b]],
+/** Bốn tam giác chung một đỉnh (cx,cy). Mỗi vùng giữ 4 đỉnh (đỉnh tâm lặp đôi) để clip-path nội suy được. */
+export function triRegions(W: number, H: number, cx: number, cy: number): Record<PortalId, Pt[]> {
+  return {
+    marketing: [[0, 0], [W, 0], [cx, cy], [cx, cy]],
+    webapp: [[0, H], [0, 0], [cx, cy], [cx, cy]],
+    print: [[W, 0], [W, H], [cx, cy], [cx, cy]],
+    design: [[W, H], [0, H], [cx, cy], [cx, cy]],
   };
+}
 
-  // nhãn: cách lõi một khoảng như nhau ở cả bốn phía
-  const gap = portrait ? 26 : Math.min(H * 0.085, 70);
+/** hov: portal đang trỏ vào → đỉnh chung dịch ra xa nó, tam giác đó nở rộng ra */
+export function computeGeometry(W: number, H: number, hov: PortalId | null = null): Geometry {
+  const portrait = W / H < 0.9;
+  const cx = W / 2, cy = H / 2; // tâm phòng đứng yên (hov không làm dịch)
+  void hov;
+  // lõi = bức tường cuối của căn phòng 3D: đồng dạng màn hình để bốn gờ tường chạy đúng theo đường chéo
+  const depth = portrait ? PORTRAIT_END : LANDSCAPE_END;
+  const cw = W * depth;
+  const ch = H * depth;
+  const l = cx - cw / 2, r = cx + cw / 2, t = cy - ch / 2, b = cy + ch / 2;
+  const regions = triRegions(W, H, cx, cy);
+
+  // nhãn đặt giữa mép màn hình và lõi logo, đối xứng quanh trục lõi
   const labels: Record<PortalId, Pt> = portrait
-    ? { marketing: [cx, t - gap], design: [cx, b + gap], webapp: [l / 2 + 4, cy], print: [W - l / 2 - 4, cy] }
-    : { marketing: [cx, t - gap], design: [cx, b + gap], webapp: [l * 0.5, cy + H * 0.12], print: [W - l * 0.5, cy + H * 0.12] };
+    ? { marketing: [W / 2, cy * 0.34], design: [W / 2, cy + (H - cy) * 0.62], webapp: [26, H / 2], print: [W - 26, H / 2] }
+    : { marketing: [W / 2, t * 0.46], design: [W / 2, b + (H - b) * 0.56], webapp: [Math.max(l * 0.46, 138), H / 2], print: [Math.min(r + (W - r) * 0.54, W - 138), H / 2] };
 
-  // vùng nghệ thuật: phía ngoài nhãn, hướng ra mép
-  // hình động 16:9, đặt về phía mép màn hình, mờ dần ở rìa (mask) để hòa vào nền
-  const vh = Math.max(t - gap * 1.5, 120) * (portrait ? 0.8 : 1);
-  const vw = Math.min(vh * (16 / 9) * 1.25, W * 0.9);
-  const artTop = { cx, cy: vh * 0.5 + 2, w: vw, h: vh };
-  const artBot = { cx, cy: H - vh * 0.5 - 2, w: vw, h: vh };
-  const sw = Math.min(l * 1.08, H * 0.62 * (16 / 9));
-  const sideCy = cy - (portrait ? H * 0.07 : H * 0.12);
+  // vùng ảnh = hộp bao của tam giác; ảnh chạy trong đó, bị clip thành tam giác
   const art: Record<PortalId, { cx: number; cy: number; w: number; h: number }> = {
-    marketing: artTop,
-    design: artBot,
-    webapp: { cx: l * 0.48, cy: sideCy, w: sw, h: sw * 9 / 16 },
-    print: { cx: W - l * 0.48, cy: sideCy, w: sw, h: sw * 9 / 16 },
+    marketing: { cx: W / 2, cy: H * 0.3, w: W, h: H * 0.6 },
+    design: { cx: W / 2, cy: H * 0.7, w: W, h: H * 0.6 },
+    webapp: { cx: W * 0.3, cy: H / 2, w: W * 0.6, h: H },
+    print: { cx: W * 0.7, cy: H / 2, w: W * 0.6, h: H },
   };
 
   return { W, H, portrait, core: { x: l, y: t, w: cw, h: ch, cx, cy, l, r, t, b }, regions, labels, art };
 }
+
+export const LANDSCAPE_END = 0.44;
+export const PORTRAIT_END = 0.62;
 
 export const polygon = (pts: Pt[]) => "polygon(" + pts.map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(",") + ")";
 

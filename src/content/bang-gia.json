@@ -1,0 +1,1236 @@
+{
+ "ngay": "2026-12-03",
+ "tien": "EUR",
+ "mwst": "chưa gồm 19%",
+ "mang": [
+  {
+   "id": "website",
+   "ten": "Làm website",
+   "ghi_chu": "Giá mua đứt. Hosting, tên miền, dịch nội dung và phí vận hành Agent/API định kỳ được dự toán riêng. Berlin: ưu tiên một phiên bản Đức và tùy chọn Việt, nội dung liên hệ/giờ mở cửa rõ trên điện thoại.",
+   "nhom": [
+    {
+     "ten": "Website doanh nghiệp",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 499,
+       "den": 499,
+       "dv": "một lần",
+       "gom": [
+        "Trang giới thiệu theo mẫu, một ngôn ngữ, nút gọi và chỉ đường",
+        "Không có Agent"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 799,
+       "den": 799,
+       "dv": "một lần",
+       "gom": [
+        "Website nhiều trang, tự cập nhật nội dung, menu hoặc bảng dịch vụ",
+        "Có Agent hỗ trợ khách"
+       ],
+       "agent": [
+        "Dự kiến triển khai: Agent trả lời khách theo nội dung đã duyệt và báo cho chủ cơ sở khi có yêu cầu; Agent không tự sửa website theo lệnh của chủ."
+       ]
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 1190,
+       "den": 1190,
+       "dv": "một lần",
+       "gom": [
+        "Thiết kế riêng, luồng đặt bàn/đặt hẹn, đào tạo sử dụng",
+        "Agent tự động chăm sóc website"
+       ],
+       "agent": [
+        "Dự kiến triển khai: Agent chăm sóc website tự động, đổi ảnh và cập nhật thông tin (giờ mở cửa, thực đơn, ưu đãi) theo yêu cầu của chủ cơ sở, đồng thời trả lời khách và nhận đặt bàn/đặt hẹn."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "ten": "Làm webapp và app tự động hóa",
+   "ghi_chu": "Phạm vi là webapp và công cụ nội bộ chạy trên trình duyệt. Giá theo hợp đồng triển khai. hosting, API, tin nhắn và bảo trì được dự toán riêng. Berlin: lập luồng theo một cơ sở hoặc một nhóm vận hành trước khi nhân rộng.",
+   "nhom": [
+    {
+     "ten": "Webapp / tự động hóa",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 1990,
+       "den": 1990,
+       "dv": "một lần",
+       "gom": [
+        "Một workflow từ form tới thông báo hoặc danh sách. hướng dẫn và nghiệm thu"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 3490,
+       "den": 3490,
+       "dv": "một lần",
+       "gom": [
+        "Webapp có đăng nhập, màn hình quản trị và một tích hợp sẵn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 5990,
+       "den": 5990,
+       "dv": "một lần",
+       "gom": [
+        "Webapp quản trị đơn hoặc lịch, phân quyền, nhật ký tác vụ và tài liệu bàn giao"
+       ],
+       "agent": [
+        "Dự kiến triển khai: Agent nhắc lịch, thông báo cho chủ khi có đơn/yêu cầu mới và tổng hợp báo cáo theo dữ liệu app."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thiet-ke",
+   "ten": "Thiết kế đồ họa",
+   "ghi_chu": "Giá thiết kế, file bàn giao theo phạm vi. In, ảnh bản quyền và dịch thuật theo báo giá riêng. Berlin: khách duyệt bản tiếng Đức và tiếng Việt, đặc biệt tên món, dịch vụ và giá trước khi xuất file.",
+   "nhom": [
+    {
+     "ten": "Logo",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 290,
+       "den": 290,
+       "dv": "một lần",
+       "gom": [
+        "Một hướng logo, file vector"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 450,
+       "den": 450,
+       "dv": "một lần",
+       "gom": [
+        "Hai hướng, bộ file in và web"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 690,
+       "den": 690,
+       "dv": "một lần",
+       "gom": [
+        "Ba hướng, bản màu/đơn sắc và quy tắc sử dụng ngắn"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Nhận diện thương hiệu",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 590,
+       "den": 590,
+       "dv": "một lần",
+       "gom": [
+        "Logo, màu và chữ cơ bản"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 890,
+       "den": 890,
+       "dv": "một lần",
+       "gom": [
+        "Logo, bảng màu, font, mini guide"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 1390,
+       "den": 1390,
+       "dv": "một lần",
+       "gom": [
+        "Styleguide và bộ mẫu ứng dụng in/số đã chốt"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Thiết kế thực đơn",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 229,
+       "den": 229,
+       "dv": "một lần",
+       "gom": [
+        "Bố cục mẫu, nội dung có sẵn, tối đa 4 trang"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 329,
+       "den": 329,
+       "dv": "một lần",
+       "gom": [
+        "Bố cục riêng, tối đa 8 trang, có ký hiệu dị ứng khách cung cấp"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 490,
+       "den": 490,
+       "dv": "một lần",
+       "gom": [
+        "Tối đa 12 trang hoặc hai ngôn ngữ theo độ dài chốt"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Thiết kế standee / roll-up",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 79,
+       "den": 79,
+       "dv": "một mẫu",
+       "gom": [
+        "Đặt nội dung lên mẫu sẵn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 119,
+       "den": 119,
+       "dv": "một mẫu",
+       "gom": [
+        "Bố cục riêng một kích thước"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 159,
+       "den": 159,
+       "dv": "một mẫu",
+       "gom": [
+        "Thiết kế theo chiến dịch, thêm một kích thước"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Thiết kế voucher",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 79,
+       "den": 79,
+       "dv": "một mẫu",
+       "gom": [
+        "Mẫu có sẵn một mặt"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 119,
+       "den": 119,
+       "dv": "một mẫu",
+       "gom": [
+        "Bố cục riêng hai mặt"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 159,
+       "den": 159,
+       "dv": "một mẫu",
+       "gom": [
+        "Bộ biến thể có trường mã/số theo file cung cấp"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Profile A4",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 249,
+       "den": 249,
+       "dv": "một lần",
+       "gom": [
+        "Profile A4 tới 4 trang theo mẫu"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 390,
+       "den": 390,
+       "dv": "một lần",
+       "gom": [
+        "Profile A4 tới 8 trang từ nội dung đã duyệt"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 590,
+       "den": 590,
+       "dv": "một lần",
+       "gom": [
+        "Profile A4 tới 12 trang, có mẫu trang dùng lại"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Thiết kế banner",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 79,
+       "den": 79,
+       "dv": "một mẫu",
+       "gom": [
+        "Bố cục theo mẫu, một kích thước"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 119,
+       "den": 119,
+       "dv": "một mẫu",
+       "gom": [
+        "Bố cục riêng, một kích thước in hoặc số"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 159,
+       "den": 159,
+       "dv": "một mẫu",
+       "gom": [
+        "Key visual cùng hai biến thể kích thước"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-an",
+   "ten": "In ấn",
+   "ghi_chu": "Mỗi giá tính trọn lô/khung hoặc m² như ghi tại dòng. Giả định khách giao file in một mẫu, phí thiết kế, express và giao nhận báo riêng. Berlin: đối chiếu báo giá giao đến quán với giá lấy tại xưởng, nhất là khổ lớn.",
+   "nhom": [
+    {
+     "ten": "Danh thiếp",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 59,
+       "den": 59,
+       "dv": "lô",
+       "gom": [
+        "100 chiếc"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 69,
+       "den": 69,
+       "dv": "lô",
+       "gom": [
+        "500 chiếc"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 85,
+       "den": 85,
+       "dv": "lô",
+       "gom": [
+        "1.000 chiếc"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Tờ rơi A6 hai mặt",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 49,
+       "den": 49,
+       "dv": "lô",
+       "gom": [
+        "100 tờ, 135 g/m²"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 55,
+       "den": 55,
+       "dv": "lô",
+       "gom": [
+        "500 tờ, 135 g/m²"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 62,
+       "den": 62,
+       "dv": "lô",
+       "gom": [
+        "1.000 tờ, 135 g/m²"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Thẻ tích điểm",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 59,
+       "den": 59,
+       "dv": "lô",
+       "gom": [
+        "100 thẻ, một bề mặt đóng dấu"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 69,
+       "den": 69,
+       "dv": "lô",
+       "gom": [
+        "500 thẻ, một bề mặt đóng dấu"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 85,
+       "den": 85,
+       "dv": "lô",
+       "gom": [
+        "1.000 thẻ, một bề mặt đóng dấu"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "In voucher A6",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 39,
+       "den": 39,
+       "dv": "lô",
+       "gom": [
+        "100 chiếc, in một mặt"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 42,
+       "den": 42,
+       "dv": "lô",
+       "gom": [
+        "250 chiếc, in một mặt"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 46,
+       "den": 46,
+       "dv": "lô",
+       "gom": [
+        "500 chiếc, in một mặt"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Tem nhãn 5 cm",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 25,
+       "den": 25,
+       "dv": "lô",
+       "gom": [
+        "100 tem"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 35,
+       "den": 35,
+       "dv": "lô",
+       "gom": [
+        "200 tem"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 55,
+       "den": 55,
+       "dv": "lô",
+       "gom": [
+        "500 tem, chốt loại bế và chất liệu"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Banner PVC theo số tấm",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 39,
+       "den": 39,
+       "dv": "lô",
+       "gom": [
+        "1 tấm 2 × 1 m"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 59,
+       "den": 59,
+       "dv": "lô",
+       "gom": [
+        "2 tấm 1 × 1 m"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 89,
+       "den": 89,
+       "dv": "lô",
+       "gom": [
+        "4 tấm 1 × 1 m"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Backdrop sự kiện",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 189,
+       "den": 189,
+       "dv": "một bộ",
+       "gom": [
+        "1 tấm vải in 3 × 2 m, dùng khung có sẵn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 259,
+       "den": 259,
+       "dv": "một bộ",
+       "gom": [
+        "1 bộ khung thẳng gần 3 m, chốt cấu hình in"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 329,
+       "den": 329,
+       "dv": "một bộ",
+       "gom": [
+        "1 bộ khung cong có vải in"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "menu",
+   "ten": "Menu in, menu đóng bìa và menu QR",
+   "ghi_chu": "Giá bìa tính theo cuốn, phí làm khuôn/thiết lập và ruột in báo riêng khi có. Berlin: xác nhận giá, dị ứng và bản dịch trước khi in. dùng QR để cập nhật món theo mùa.",
+   "nhom": [
+    {
+     "ten": "Menu in A4 có cán",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 39,
+       "den": 39,
+       "dv": "lô",
+       "gom": [
+        "10 tờ A4 có cán"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 69,
+       "den": 69,
+       "dv": "lô",
+       "gom": [
+        "25 tờ A4 có cán"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 119,
+       "den": 119,
+       "dv": "lô",
+       "gom": [
+        "50 tờ A4 có cán"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Menu gỗ khắc laser",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 12,
+       "den": 12,
+       "dv": "cuốn",
+       "gom": [
+        "Bìa gỗ đơn giản, khắc tiêu đề có sẵn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 16,
+       "den": 16,
+       "dv": "cuốn",
+       "gom": [
+        "A4/logo laser, tính theo lô 10 cuốn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 19,
+       "den": 19,
+       "dv": "cuốn",
+       "gom": [
+        "A4/khắc sâu, tính theo lô 10 cuốn"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Menu khảm (gỗ hoặc xà cừ)",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Khảm tên/điểm nhấn nhỏ"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Khảm logo theo mẫu"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Khảm nhiều chi tiết theo mẫu và duyệt mẫu thật"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Bìa da logo nổi 3D",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Bìa da giả, logo nổi đơn giản"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Bìa da và logo nổi theo mẫu"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Da thật, logo 3D và duyệt mẫu hoàn thiện"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Menu da + gỗ",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 29,
+       "den": 29,
+       "dv": "cuốn",
+       "gom": [
+        "Gỗ với phần bọc da cơ bản"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Gỗ có gáy da và ruột thay được"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": null,
+       "den": null,
+       "dv": "cuốn",
+       "gom": [
+        "Gỗ nguyên, gáy da thật, logo riêng"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Menu điện tử QR",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 9,
+       "den": 9,
+       "dv": "tháng/điểm bán",
+       "gom": [
+        "QR tĩnh tới menu có sẵn, khách tự phục vụ"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 19,
+       "den": 19,
+       "dv": "tháng/điểm bán",
+       "gom": [
+        "Trang menu chỉnh sửa, ảnh và nhóm món theo dữ liệu khách"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 39,
+       "den": 39,
+       "dv": "tháng/điểm bán",
+       "gom": [
+        "Đa ngôn ngữ, lọc món và liên kết đặt bàn"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "ten": "Marketing và vận hành social media",
+   "ghi_chu": "Ba gói phí cố định theo tháng cho một thương hiệu tại một địa điểm. Cùng nội dung có thể định dạng lại để đăng Facebook/Instagram từ gói Nâng cao. Berlin: gom chụp và quay vào một lịch tại quán hoặc tiệm. đi xa và buổi phát sinh báo riêng.",
+   "nhom": [
+    {
+     "ten": "Chăm kênh và sản xuất nội dung",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Cơ bản",
+       "tu": 249,
+       "den": 249,
+       "dv": "tháng",
+       "gom": [
+        "1 bài/tuần, ảnh thiết kế từ ảnh khách gửi, viết nội dung và đăng trên 1 kênh"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Nâng cao",
+       "tu": 449,
+       "den": 449,
+       "dv": "tháng",
+       "gom": [
+        "2 bài/tuần, gồm ảnh chụp tại chỗ và 1 video ngắn/tháng, một buổi sản xuất tối đa 2 giờ"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 699,
+       "den": 699,
+       "dv": "tháng",
+       "gom": [
+        "3 bài/tuần, ảnh và video, tối đa 3 video ngắn/tháng, báo cáo tháng",
+        "Đội Agent tìm khách hàng"
+       ],
+       "agent": [
+        "Dự kiến triển khai: đội Agent tìm kiếm khách hàng tiềm năng cho cơ sở, gửi danh sách để chủ duyệt; tổng hợp báo cáo tháng từ số liệu kênh được cấp và gợi ý chủ đề tháng sau."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "google-business",
+   "ten": "Google Business Profile",
+   "ghi_chu": "Phí dịch vụ cho một địa điểm. Berlin: đồng bộ tên, địa chỉ, điện thoại, giờ nghỉ lễ và liên kết đặt bàn/đặt hẹn. khách giữ quyền chủ hồ sơ và thực hiện xác minh với Google.",
+   "nhom": [
+    {
+     "ten": "Tạo, tối ưu và chăm hồ sơ Google",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 119,
+       "den": 119,
+       "dv": "tháng/điểm bán",
+       "gom": [
+        "Cập nhật giờ, danh mục, 1 bài và tối đa 10 phản hồi đánh giá/tháng"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 179,
+       "den": 179,
+       "dv": "tháng/điểm bán",
+       "gom": [
+        "Tối đa 4 bài và 20 phản hồi/tháng, cập nhật ảnh khách cấp và báo cáo"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 279,
+       "den": 279,
+       "dv": "tháng/điểm bán",
+       "gom": [
+        "Tối đa 8 bài và 40 phản hồi/tháng, rà soát SEO địa phương, đồng bộ danh mục/liên kết và báo cáo"
+       ],
+       "agent": [
+        "Dự kiến triển khai: Agent soạn nháp phản hồi đánh giá theo mẫu để chủ cơ sở duyệt và tổng hợp lượt gọi/chỉ đường trong báo cáo tháng từ số liệu được cấp."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Tạo hoặc tối ưu hồ sơ hiện có",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 199,
+       "den": 199,
+       "dv": "một lần",
+       "gom": [
+        "Hỗ trợ khai hoặc nhận quyền hồ sơ, xác minh do chủ cơ sở thực hiện"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 299,
+       "den": 299,
+       "dv": "một lần",
+       "gom": [
+        "Chuẩn hóa thông tin, danh mục, ảnh khách cấp và liên kết"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 399,
+       "den": 399,
+       "dv": "một lần",
+       "gom": [
+        "Rà soát trùng lặp, liên kết đặt hẹn và lịch đăng ban đầu"
+       ],
+       "agent": [
+        "Dự kiến triển khai khi đi kèm gói chăm tháng: Agent chuẩn bị mẫu nháp trả lời đánh giá cho chủ cơ sở duyệt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quang-cao",
+   "ten": "Quản lý quảng cáo Facebook, Instagram và Google",
+   "ghi_chu": "Phí iKova là công quản lý. Ngân sách do khách duyệt và trả trực tiếp trong tài khoản nền tảng, để null vì chưa có mục tiêu và dữ liệu chạy. Setup/đo lường, nội dung quảng cáo và landing page báo theo phạm vi. Berlin: thống nhất vùng chạy và ngôn ngữ theo khách thực tế.",
+   "nhom": [
+    {
+     "ten": "Quản lý Google Ads",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 299,
+       "den": 299,
+       "dv": "tháng",
+       "gom": [
+        "Một chiến dịch Search địa phương"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 449,
+       "den": 449,
+       "dv": "tháng",
+       "gom": [
+        "Mở rộng nhóm từ khóa, theo dõi chuyển đổi, báo cáo"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 690,
+       "den": 690,
+       "dv": "tháng",
+       "gom": [
+        "Nhiều chiến dịch cho một cơ sở, kiểm tra truy vấn và báo cáo sâu"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Quản lý Facebook / Instagram Ads",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 299,
+       "den": 299,
+       "dv": "tháng",
+       "gom": [
+        "Một chiến dịch Facebook/Instagram từ nội dung có sẵn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 449,
+       "den": 449,
+       "dv": "tháng",
+       "gom": [
+        "Chiến dịch tin nhắn/lead và thử nhiều mẫu quảng cáo"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 649,
+       "den": 649,
+       "dv": "tháng",
+       "gom": [
+        "Tối ưu nhiều chiến dịch và theo dõi nhóm khách theo mục tiêu"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anh-video",
+   "ten": "Chụp ảnh món và video quảng cáo món ăn",
+   "ghi_chu": "Giá theo buổi/gói tại một địa điểm. Berlin: hẹn ngoài giờ cao điểm, bếp chuẩn bị món theo thứ tự. Báo rõ quyền dùng cho web/social/quảng cáo, giấy phép nhạc, diễn viên, đạo cụ và chi phí di chuyển khi có.",
+   "nhom": [
+    {
+     "ten": "Gói chụp ảnh món",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 399,
+       "den": 399,
+       "dv": "gói",
+       "gom": [
+        "Tới 10 ảnh đã chỉnh"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 599,
+       "den": 599,
+       "dv": "gói",
+       "gom": [
+        "Tới 20 ảnh, chỉnh màu và xuất file web"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 799,
+       "den": 799,
+       "dv": "gói",
+       "gom": [
+        "Tới 30 ảnh, thêm phiên bản cắt khung cho menu và social"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Gói ảnh món và video quảng cáo",
+     "muc": [
+      {
+       "ma": "binh-dan",
+       "ten": "Bình dân",
+       "tu": 599,
+       "den": 599,
+       "dv": "gói",
+       "gom": [
+        "Tới 8 ảnh và 1 reel 15–20 giây, một buổi ngắn"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "trung-binh",
+       "ten": "Trung bình",
+       "tu": 990,
+       "den": 990,
+       "dv": "gói",
+       "gom": [
+        "Tới 18 ảnh và 2 video 15–30 giây"
+       ],
+       "agent": []
+      },
+      {
+       "ma": "cao-cap",
+       "ten": "Cao cấp",
+       "tu": 1490,
+       "den": 1490,
+       "dv": "gói",
+       "gom": [
+        "Tới 25 ảnh, 1 clip quảng cáo 30–60 giây và 2 bản cắt ngắn"
+       ],
+       "agent": [
+        "Agent tư vấn của iKova tra danh mục dịch vụ và hướng dẫn chọn cấu hình hoặc lưu yêu cầu trên trình duyệt."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

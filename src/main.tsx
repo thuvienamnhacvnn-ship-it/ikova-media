@@ -13,6 +13,8 @@ import "@fontsource/jetbrains-mono/500.css";
 import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/shell.css";
+import "./styles/tech.css";
+import "./styles/space.css";
 import App from "./App";
 
 createRoot(document.getElementById("root")!).render(

@@ -1,3 +1,6 @@
 _w-agent/
 node_modules/
 dist/
+_media/
+debug.log
+*.tsbuildinfo

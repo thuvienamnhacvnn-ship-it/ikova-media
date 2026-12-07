@@ -1,33 +1,77 @@
-/**
- * Asset manifest — MỘT chỗ khai báo mọi đường dẫn. Thay file thật trong public/assets/... rồi giữ nguyên tên,
- * hoặc đổi đường dẫn ở đây. `status`: ready = có file thật; needed = đang chờ ảnh (UI có fallback).
- */
-const img = (n: string) => `/assets/img/${n}`;
-const vid = (n: string) => `/assets/video/${n}`;
-
+/** Ảnh trên bốn mặt phòng ở trang chủ. Mỗi mặt một loại riêng, không dùng chung ảnh giữa các mặt. */
 export const ASSETS = {
-  logo: img("logo-ikova.png"), // logo gốc iKova, alpha thật
-  // ảnh lớn
-  coreTorus: img("core-torus.png"), // alpha (tách từ nền đen)
-  webGlass: img("web-glass.png"), // alpha
-  printHero: img("print-hero.jpg"),
-  archNight: img("arch-night.jpg"),
-  spaceHero: img("space-hero.jpg"),
-  printIdentity: img("print-identity.jpg"),
-  printEditorial: img("print-editorial.jpg"),
-  printMenu: img("print-menu.jpg"),
-  spaceQuiet: img("space-quiet.jpg"),
-  spaceSora: img("space-sora.jpg"),
-  spaceSignage: img("space-signage.jpg"),
-  webSora: img("web-sora.jpg"),
-  webMaison: img("web-maison.jpg"),
-  // 6 thumbnail Pulse Content (cắt từ mk-sheet)
-  mk: [1, 2, 3, 4, 5, 6].map((i) => img(`mk-${i}.jpg`)),
-  // video loop portal trang chủ (muted, loop, playsInline)
-  video: {
-    marketing: { src: vid("portal-marketing.mp4"), poster: img("portal-marketing-poster.jpg") },
-    webapp: { src: vid("portal-webapp.mp4"), poster: img("portal-webapp-poster.jpg") },
-    print: { src: vid("portal-print.mp4"), poster: img("portal-print-poster.jpg") },
-    design: { src: vid("portal-design.mp4"), poster: img("portal-design-poster.jpg") },
-  },
-} as const;
+  logo: "/assets/img/logo-ikova-clean.webp",
+  slides: {
+  // mặt trên = ấn phẩm thiết kế để in (mẫu iKova tự dựng: _w-agent/an-pham/render.py). Không trùng ảnh web ở tường trái.
+  "marketing": [
+    "/assets/an-pham-bo/bo-01.webp",
+    "/assets/an-pham-bo/bo-02.webp",
+    "/assets/an-pham-bo/bo-03.webp",
+    "/assets/an-pham-bo/bo-04.webp",
+    "/assets/an-pham-bo/bo-05.webp",
+    "/assets/an-pham-bo/bo-06.webp",
+    "/assets/an-pham-bo/bo-07.webp",
+    "/assets/an-pham-bo/bo-08.webp",
+    "/assets/an-pham-bo/bo-09.webp",
+    "/assets/an-pham-bo/bo-10.webp",
+    "/assets/an-pham-bo/bo-11.webp",
+    "/assets/an-pham-bo/bo-12.webp",
+    "/assets/an-pham-bo/bo-13.webp",
+    "/assets/an-pham-bo/bo-14.webp",
+    "/assets/an-pham-bo/bo-15.webp",
+    "/assets/an-pham-bo/bo-16.webp"
+  ],
+  "webapp": [
+    "/assets/work/sora1.jpg",
+    "/assets/work/itw-berlin.jpg",
+    "/assets/work/sora2.jpg",
+    "/assets/work/vegan.jpg",
+    "/assets/work/xigon.jpg",
+    "/assets/work/lucky-booking.jpg",
+    "/assets/work/hoang-termin.jpg",
+    "/assets/work/sora-reservierung.jpg",
+    "/assets/work/lucky-nails.jpg",
+    "/assets/work/hoang-beauty.jpg",
+    "/assets/work/rangdong.jpg",
+    "/assets/work/sora-menu.jpg"
+  ],
+  "print": [
+    "/assets/menu/sora-ca-chep.jpg",
+    "/assets/menu/tre-xanh.jpg",
+    "/assets/menu/moc-an.jpg",
+    "/assets/menu/mizumi.jpg",
+    "/assets/menu/sora-den.jpg",
+    "/assets/menu/huong-viet.jpg",
+    "/assets/menu/beef-house.jpg",
+    "/assets/menu/koi-garden.jpg",
+    "/assets/menu/sora-hoa-dao.jpg",
+    "/assets/menu/rang-dong-chua.jpg",
+    "/assets/menu/sora-torii.jpg",
+    "/assets/menu/oliva.jpg",
+    "/assets/menu/rang-dong-do.jpg",
+    "/assets/menu/pho-an.jpg",
+    "/assets/menu/viet-fusion.jpg",
+    "/assets/menu/tram-viet-tre.jpg"
+  ],
+  "design": [
+    "/assets/studio/video-1.jpg",
+    "/assets/studio/mon-1.jpg",
+    "/assets/studio/bien3d-1.jpg",
+    "/assets/studio/bien-1.jpg",
+    "/assets/studio/cnc-1.jpg",
+    "/assets/studio/noithat-1.jpg",
+    "/assets/studio/video-2.jpg",
+    "/assets/studio/mon-2.jpg",
+    "/assets/studio/bien3d-2.jpg",
+    "/assets/studio/bien-2.jpg",
+    "/assets/studio/cnc-2.jpg",
+    "/assets/studio/noithat-2.jpg",
+    "/assets/studio/video-3.jpg",
+    "/assets/studio/mon-3.jpg",
+    "/assets/studio/bien3d-3.jpg",
+    "/assets/studio/bien-3.jpg",
+    "/assets/studio/cnc-3.jpg",
+    "/assets/studio/noithat-3.jpg"
+  ]
+} as Record<"marketing" | "webapp" | "print" | "design", string[]>,
+};

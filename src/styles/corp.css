@@ -1,0 +1,55 @@
+/* ===== Hệ nhận diện cấp công ty: viền kim loại mảnh, góc đánh dấu, hoa văn khắc chìm. Không phát sáng. ===== */
+:root {
+  --metal: linear-gradient(90deg, transparent, #7a6640 14%, #e4cf9c 50%, #7a6640 86%, transparent);
+  --metal-edge: linear-gradient(150deg, #8f784a 0%, #3a3223 28%, #26231d 62%, #6e5b37 100%);
+  --panel: linear-gradient(180deg, #19181a, #111012);
+}
+/* ô viền kim loại: nền hai lớp để viền chuyển sắc mà vẫn bo góc */
+.mx { border: 1px solid transparent; background: var(--panel) padding-box, var(--metal-edge) border-box; }
+/* bốn góc đánh dấu như bản vẽ kỹ thuật */
+.tick { position: relative; }
+.tick::before, .tick::after { content: ""; position: absolute; width: 14px; height: 14px; pointer-events: none; z-index: 2; }
+.tick::before { left: 6px; top: 6px; border-left: 1px solid var(--gold); border-top: 1px solid var(--gold); }
+.tick::after { right: 6px; bottom: 6px; border-right: 1px solid var(--gold); border-bottom: 1px solid var(--gold); }
+/* đầu mục: nhãn nhỏ + đường kim loại kéo hết bề ngang */
+.cap { display: flex; align-items: center; gap: 10px; margin: 0; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); white-space: nowrap; }
+.cap::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, #6e5b37, transparent); }
+
+.page { background:
+  repeating-radial-gradient(circle at 108% -12%, transparent 0 22px, rgba(199,170,113,.045) 22px 23px),
+  repeating-radial-gradient(circle at -10% 112%, transparent 0 26px, rgba(199,170,113,.035) 26px 27px),
+  radial-gradient(120% 90% at 20% 0%, #1b1a1c 0%, #0e0e10 55%, #09090a 100%); }
+
+/* ---------- thanh trạng thái ---------- */
+.gs { position: relative; z-index: 6; flex: none; display: flex; align-items: center; gap: 18px; height: 36px; padding: 0 18px; background: #0a0a0b; font-size: 12px; white-space: nowrap; }
+.gs::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--metal); }
+.gs b { color: var(--gold); letter-spacing: .06em; }
+.gs-where { font-family: var(--mono); color: rgba(231,230,220,.6); padding-left: 18px; border-left: 1px solid #3a3223; }
+.gs ul { flex: 1; min-width: 0; display: flex; margin: 0; padding: 0; list-style: none; overflow: hidden; }
+.gs li { border-left: 1px solid #3a3223; }
+.gs li button { height: 36px; padding: 0 14px; border: 0; background: none; color: rgba(231,230,220,.72); font-size: 12px; }
+.gs li button:hover { color: var(--cream); background: #17161a; }
+.gs-count { font-family: var(--mono); color: var(--sage); }
+
+@media (max-width: 1280px) {
+}
+@media (max-width: 1000px) {
+  .gs { display: none; }
+}
+
+/* ---------- chân trang lớn (trang sản phẩm + thư viện) ---------- */
+.bf { position: relative; margin-top: clamp(56px, 7vw, 110px); padding: 46px var(--gutter) 34px; background: #0a0a0b; }
+.bf::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--metal); }
+.bf-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; padding-bottom: 30px; border-bottom: 1px solid #26231d; }
+.bf-top h2 { margin: 0; max-width: 20ch; font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 3.6vw, 58px); line-height: 1.08; color: var(--cream); }
+.bf-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
+.bf-cols > div { padding: 26px 20px 8px 0; }
+.bf-cols > div + div { padding-left: 20px; border-left: 1px solid #26231d; }
+.bf-cols h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 14px; color: var(--gold); }
+.bf-cols h3 svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.35; }
+.bf-cols button { display: block; width: 100%; min-height: 34px; padding: 6px 0; border: 0; background: none; color: rgba(231,230,220,.78); font-size: 13.5px; line-height: 1.4; text-align: left; }
+.bf-cols button:hover { color: var(--cream); text-decoration: underline; }
+.bf-end { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 26px; padding-top: 22px; border-top: 1px solid #26231d; font-size: 12.5px; color: rgba(231,230,220,.55); }
+.bf-end img { height: 34px; }
+@media (max-width: 900px) { .bf-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bf-cols > div:nth-child(3) { border-left: 0; padding-left: 0; } }
+@media (max-width: 480px) { .bf-cols { grid-template-columns: minmax(0, 1fr); } .bf-cols > div + div { border-left: 0; padding-left: 0; border-top: 1px solid #26231d; } }

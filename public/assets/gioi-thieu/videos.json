@@ -1,0 +1,102 @@
+[
+ {
+  "id": "tong-quan",
+  "title": "iKova làm được gì",
+  "short": "Tổng quan",
+  "path": "/",
+  "points": [
+   "Website và webapp có Agent chăm sóc",
+   "Menu cao cấp và menu điện tử",
+   "Thiết kế và in ấn",
+   "Chụp ảnh, quay phim, dựng quảng cáo",
+   "Thiết kế nội thất",
+   "Nhận diện thương hiệu và biển bảng 3D"
+  ],
+  "file": "/assets/gioi-thieu/tong-quan.mp4",
+  "poster": "/assets/gioi-thieu/tong-quan.jpg",
+  "captions": null
+ },
+ {
+  "id": "website-agent",
+  "title": "Website & webapp có Agent",
+  "short": "Website & Agent",
+  "path": "/website-app",
+  "points": [
+   "Agent tự chăm sóc web, thay hình ảnh và cập nhật thông tin theo ý chủ quán qua tin nhắn WhatsApp",
+   "Tự chăm sóc khách và báo chủ quán khi khách chốt đơn",
+   "Sản phẩm 3D xoay xem được như ngoài thật",
+   "Kết nối các kênh mạng xã hội để hình ảnh, thông tin sản phẩm nhất quán",
+   "Lập kế hoạch marketing, tiếp cận khách, nghiên cứu đối thủ quanh quán"
+  ],
+  "file": "/assets/gioi-thieu/website-agent.mp4",
+  "poster": "/assets/gioi-thieu/website-agent.jpg",
+  "captions": null
+ },
+ {
+  "id": "menu",
+  "title": "Menu cao cấp & menu điện tử",
+  "short": "Menu",
+  "path": "/in-an-menu",
+  "points": [
+   "Bóc tách 3D từng lớp để thấy chất liệu và kết cấu",
+   "Menu điện tử đổi món theo ý chủ qua phần mềm trên điện thoại, có Agent trợ giúp"
+  ],
+  "file": "/assets/gioi-thieu/menu.mp4",
+  "poster": "/assets/gioi-thieu/menu.jpg",
+  "captions": null
+ },
+ {
+  "id": "thiet-ke-in-an",
+  "title": "Thiết kế & in ấn",
+  "short": "In ấn",
+  "path": "/marketing-thiet-ke",
+  "points": [
+   "Đội ngũ tư vấn thiết kế in ấn chuyên sâu",
+   "Giá rẻ, trả hàng nhanh, đúng hẹn"
+  ],
+  "file": "/assets/gioi-thieu/thiet-ke-in-an.mp4",
+  "poster": "/assets/gioi-thieu/thiet-ke-in-an.jpg",
+  "captions": null
+ },
+ {
+  "id": "anh-phim",
+  "title": "Chụp ảnh, quay phim & quảng cáo",
+  "short": "Ảnh & phim",
+  "path": "/quang-cao-khong-gian",
+  "points": [
+   "Các gói chụp ảnh, quay phim, dựng phim",
+   "Dựng video ngắn và video quảng cáo cho nhà hàng, tiệm nail, doanh nghiệp"
+  ],
+  "file": "/assets/gioi-thieu/anh-phim.mp4",
+  "poster": "/assets/gioi-thieu/anh-phim.jpg",
+  "captions": null
+ },
+ {
+  "id": "noi-that",
+  "title": "Thiết kế nội thất",
+  "short": "Nội thất",
+  "path": "/quang-cao-khong-gian",
+  "points": [
+   "Tư vấn theo không gian từng quán, từng ngành nghề",
+   "Bản demo thiết kế miễn phí để xem trước",
+   "Không gian tiệm nail, nhà hàng với vật liệu mới, hợp xu hướng"
+  ],
+  "file": "/assets/gioi-thieu/noi-that.mp4",
+  "poster": "/assets/gioi-thieu/noi-that.jpg",
+  "captions": null
+ },
+ {
+  "id": "nhan-dien",
+  "title": "Nhận diện thương hiệu & biển bảng 3D",
+  "short": "Nhận diện",
+  "path": "/quang-cao-khong-gian",
+  "points": [
+   "Thiết kế sáng tạo bộ nhận diện thương hiệu",
+   "Biển bảng 3D nhiều chất liệu",
+   "Logo sang trọng, đẳng cấp"
+  ],
+  "file": "/assets/gioi-thieu/nhan-dien.mp4",
+  "poster": "/assets/gioi-thieu/nhan-dien.jpg",
+  "captions": null
+ }
+]

@@ -5,15 +5,16 @@ import Home from "./components/Home";
 import MotionToggle from "./components/MotionToggle";
 import { computeGeometry, lerpRegion, polygon, type PortalId } from "./lib/geometry";
 import { byId, byPath } from "./lib/portals";
-import { modalStack, motionStore, useUserPaused } from "./lib/motionStore";
+import { modalStack, useMotionPaused } from "./lib/motionStore";
+import AgentConsole from "./agent/AgentConsole";
+import Transit from "./components/tech/Transit";
+import { useButtonFeedback } from "./components/tech/interaction";
 
-// Trang con tải chậm: chỉ tải khi mở
-const pages: Record<PortalId, React.LazyExoticComponent<() => JSX.Element>> = {
-  marketing: lazy(() => import("./pages/AutoMarketing")),
-  webapp: lazy(() => import("./pages/WebApp")),
-  print: lazy(() => import("./pages/Print")),
-  design: lazy(() => import("./pages/DesignBuild")),
-};
+// Bỏ hiệu ứng mở/đóng hình tam giác của cổng cũ: chuyển trang do phòng 3D và chữ iKova bay ra đảm nhiệm
+const INSTANT = true;
+
+// Trang dịch vụ tải chậm: chỉ tải khi mở
+const ServicePage = lazy(() => import("./pages/ServicePage"));
 
 function useViewport() {
   const [s, set] = useState(() => ({ W: window.innerWidth, H: window.innerHeight }));
@@ -29,9 +30,10 @@ export default function App() {
   const loc = useLocation();
   const nav = useNavigate();
   const { W, H } = useViewport();
-  const geo = computeGeometry(W, H);
+  const [hov, setHov] = useState<PortalId | null>(null);
+  const geo = computeGeometry(W, H, hov);
   const active: PortalId | null = byPath(loc.pathname)?.id ?? null;
-  useEffect(() => { if (!active && loc.pathname !== "/") nav("/", { replace: true }); }, [active, loc.pathname, nav]);
+  useEffect(() => { if (!active && loc.pathname !== "/") nav(loc.pathname.startsWith("/may-camera-ai") ? "/quang-cao-khong-gian" : "/", { replace: true }); }, [active, loc.pathname, nav]);
 
   const p = useMotionValue(active ? 1 : 0); // tiến độ mở portal 0..1
   const [shown, setShown] = useState<PortalId | null>(active);
@@ -39,7 +41,8 @@ export default function App() {
   const [covered, setCovered] = useState(!!active);
   const geoRef = useRef(geo); geoRef.current = geo;
   const shownRef = useRef(shown); shownRef.current = shown;
-  const userPaused = useUserPaused();
+  const paused = useMotionPaused();
+  useButtonFeedback();
 
   const clip = useTransform(p, (v) => (v >= 0.999 || !shownRef.current ? "none" : polygon(lerpRegion(shownRef.current, geoRef.current, v))));
   const homeDim = useTransform(p, [0, 1], [1, 0.25]);
@@ -52,22 +55,28 @@ export default function App() {
   // Mở / đóng theo route (cũng chạy khi Back/Forward)
   useEffect(() => {
     let ctl: ReturnType<typeof animate> | undefined;
+    let activeEffect = true;
     if (active) {
       setShown(active);
       document.title = `${byId(active).short} — iKova`;
-      ctl = animate(p, 1, { duration: motionStore.reduced() ? 0.01 : 0.95, ease: [0.65, 0, 0.2, 1] });
-      ctl.then(() => requestAnimationFrame(() => document.querySelector<HTMLElement>("[data-page-title]")?.focus({ preventScroll: true })));
+      if (p.get() >= .999 || paused || INSTANT) { p.set(1); setReady(true); setCovered(true); return; }
+      ctl = animate(p, 1, { duration: 0.95, ease: [0.65, 0, 0.2, 1] });
+      ctl.then(() => requestAnimationFrame(() => {
+        if (activeEffect && modalStack.depth() === 0) document.querySelector<HTMLElement>("[data-page-title]")?.focus({ preventScroll: true });
+      }));
     } else {
-      document.title = "iKova — Ideas · Spaces · Solutions";
+      document.title = "iKova — Marketing · Website · In ấn · Quảng cáo & Không gian";
       const last = shownRef.current;
-      ctl = animate(p, 0, { duration: motionStore.reduced() ? 0.01 : 0.85, ease: [0.65, 0, 0.2, 1] });
+      if (paused || INSTANT || p.get() === 0) { p.set(0); setShown(null); setReady(false); setCovered(false); return; }
+      ctl = animate(p, 0, { duration: 0.85, ease: [0.65, 0, 0.2, 1] });
       ctl.then(() => {
+        if (!activeEffect) return;
         setShown(null); setReady(false);
         requestAnimationFrame(() => last && document.querySelector<HTMLElement>(`[data-portal="${last}"]`)?.focus({ preventScroll: true }));
       });
     }
-    return () => ctl?.stop();
-  }, [active]);
+    return () => { activeEffect = false; ctl?.stop(); };
+  }, [active, paused, p]);
 
   // Escape: đóng modal trước, rồi mới đóng trang
   useEffect(() => {
@@ -79,23 +88,23 @@ export default function App() {
     return () => window.removeEventListener("keydown", onKey);
   }, [active, nav]);
 
-  const Page = shown ? pages[shown] : null;
-
   return (
     <>
       <motion.div className="home-wrap" style={{ opacity: homeDim }}>
-        <Home geo={geo} selected={active} covered={covered} onOpen={(_id, path) => nav(path)} />
+        <Home geo={geo} selected={active} covered={covered} onHover={setHov} onOpen={(_id, path) => nav(path)} />
       </motion.div>
 
-      {Page && (
+      {shown && (
         <motion.div className="overlay" data-ready={ready ? "1" : "0"} style={{ clipPath: clip }}>
           <Suspense fallback={<div className="overlay-fallback" aria-busy="true" />}>
-            <Page />
+            <ServicePage id={shown} />
           </Suspense>
         </motion.div>
       )}
 
       {!shown && <MotionToggle />}
+      <Transit />
+      <AgentConsole />
     </>
   );
 }

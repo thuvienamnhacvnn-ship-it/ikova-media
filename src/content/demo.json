@@ -1,0 +1,44 @@
+[
+ {
+  "service": "website-thong-minh-agent-cham-soc-khach-hang",
+  "client": "Perlmutt Nail Atelier",
+  "brand": "Tiệm nail",
+  "img": "/assets/demo/web-mau/nail.jpg",
+  "note": "Mẫu giao diện website tiệm nail cho khách giả định (ảnh dựng bằng ChatGPT)."
+ },
+ {
+  "service": "website-thong-minh-agent-cham-soc-khach-hang",
+  "client": "Tre Xanh Küche",
+  "brand": "Nhà hàng Việt–Á",
+  "img": "/assets/demo/web-mau/nha-hang.jpg",
+  "note": "Mẫu giao diện website nhà hàng việt–á cho khách giả định (ảnh dựng bằng ChatGPT)."
+ },
+ {
+  "service": "website-thong-minh-agent-cham-soc-khach-hang",
+  "client": "Blütenpost Mara",
+  "brand": "Tiệm hoa",
+  "img": "/assets/demo/web-mau/tiem-hoa.jpg",
+  "note": "Mẫu giao diện website tiệm hoa cho khách giả định (ảnh dựng bằng ChatGPT)."
+ },
+ {
+  "service": "website-thong-minh-agent-cham-soc-khach-hang",
+  "client": "Stillwasser Spa",
+  "brand": "Spa",
+  "img": "/assets/demo/web-mau/spa.jpg",
+  "note": "Mẫu giao diện website spa cho khách giả định (ảnh dựng bằng ChatGPT)."
+ },
+ {
+  "service": "website-thong-minh-agent-cham-soc-khach-hang",
+  "client": "Schnittwerk Linde",
+  "brand": "Salon tóc",
+  "img": "/assets/demo/web-mau/salon-toc.jpg",
+  "note": "Mẫu giao diện website salon tóc cho khách giả định (ảnh dựng bằng ChatGPT)."
+ },
+ {
+  "service": "website-thong-minh-agent-cham-soc-khach-hang",
+  "client": "Wimperntraum Nova",
+  "brand": "Studio mi & móng",
+  "img": "/assets/demo/web-mau/mi-mong.jpg",
+  "note": "Mẫu giao diện website studio mi & móng cho khách giả định (ảnh dựng bằng ChatGPT)."
+ }
+]

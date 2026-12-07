@@ -1,0 +1,506 @@
+[
+ {
+  "file": "001.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/hero_mockup_white2.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1200,
+  "h": 1367
+ },
+ {
+  "file": "002.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/stressed_owner.jpg",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "file": "003.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/happy_owner.jpg",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "file": "004.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/Book Appointment.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1024,
+  "h": 559
+ },
+ {
+  "file": "005.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/e-Gift Card.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1024,
+  "h": 559
+ },
+ {
+  "file": "006.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/Menu.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1200,
+  "h": 1191
+ },
+ {
+  "file": "007.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/Map.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1200,
+  "h": 655
+ },
+ {
+  "file": "008.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website/images/Responsive.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1047,
+  "h": 765
+ },
+ {
+  "file": "009.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/Contact.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1200,
+  "h": 655
+ },
+ {
+  "file": "010.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/why-nails.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1024,
+  "h": 559
+ },
+ {
+  "file": "011.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/why-seo.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1400,
+  "h": 763
+ },
+ {
+  "file": "012.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/why-booking.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1200,
+  "h": 655
+ },
+ {
+  "file": "013.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/nail-booking-website//images/why-support.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 1200,
+  "h": 670
+ },
+ {
+  "file": "014.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-63.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "015.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-62.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "016.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-61.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "017.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-60.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "018.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-59.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "019.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-58.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "020.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-57.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "021.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-56.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "022.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-49.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "023.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-48.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "024.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-47.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "025.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-44.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "026.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-43.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "027.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-42.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "028.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-41.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "029.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-40.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "030.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-39.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "031.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-38.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "032.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-37.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "033.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-36.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "034.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-32.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "035.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-30.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "036.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-29.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "037.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-28.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "038.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-27.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "039.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-26.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "040.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/template/template-25.png",
+  "page": "https://wocprint.com/nail-booking-website/",
+  "w": 909,
+  "h": 579
+ },
+ {
+  "file": "041.jpg",
+  "img": "https://wocprint.com/wp-content/uploads/2026/01/egift.jpg",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 1400,
+  "h": 555
+ },
+ {
+  "file": "042.jpg",
+  "img": "https://wocprint.com/wp-content/uploads/2026/03/Standard-Package-New.jpg",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 1174,
+  "h": 1400
+ },
+ {
+  "file": "043.jpg",
+  "img": "https://wocprint.com/wp-content/uploads/2026/03/VIP-Package-New.jpg",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 1174,
+  "h": 1400
+ },
+ {
+  "file": "044.jpg",
+  "img": "https://wocprint.com/wp-content/uploads/2026/03/select-plan.png",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "file": "045.jpg",
+  "img": "https://wocprint.com/wp-content/uploads/2026/03/setup.png",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "file": "046.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/facebook.png",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "047.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/pinterest.png",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "048.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/google.png",
+  "page": "https://wocprint.com/egift-card-packages/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "049.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/digital-signage-for-nail-salon.jpg",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 1200,
+  "h": 600
+ },
+ {
+  "file": "050.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/financial-profit.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "051.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/nail.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "052.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/happiness.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "053.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/quality.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "054.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/social-media.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "055.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/video.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 500,
+  "h": 500
+ },
+ {
+  "file": "056.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/money.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 500,
+  "h": 500
+ },
+ {
+  "file": "057.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/slideshowtv1.jpg",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 912,
+  "h": 513
+ },
+ {
+  "file": "058.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/slideshowtv2.jpg",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 912,
+  "h": 513
+ },
+ {
+  "file": "059.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/slideshowtv3.jpg",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 912,
+  "h": 513
+ },
+ {
+  "file": "060.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/digital-signage/slideshowtv4.jpg",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 912,
+  "h": 513
+ },
+ {
+  "file": "061.jpg",
+  "img": "https://wocprint.com/wp-content/themes/GOSThemes/website-design-for-nail-salon/images/twitter.png",
+  "page": "https://wocprint.com/digital-signage/",
+  "w": 512,
+  "h": 512
+ },
+ {
+  "file": "062.jpg",
+  "img": "https://printingfornailssalon.com/website/template-1/images/slide-1.jpg",
+  "page": "https://printingfornailssalon.com/website/template-1/",
+  "w": 1400,
+  "h": 602
+ },
+ {
+  "file": "063.jpg",
+  "img": "https://printingfornailssalon.com/website/template-1/images/slide-2.jpg",
+  "page": "https://printingfornailssalon.com/website/template-1/",
+  "w": 1400,
+  "h": 602
+ },
+ {
+  "file": "064.jpg",
+  "img": "https://printingfornailssalon.com/website/template-2/images/before-after-1.jpg",
+  "page": "https://printingfornailssalon.com/website/template-2/",
+  "w": 549,
+  "h": 400
+ },
+ {
+  "file": "065.jpg",
+  "img": "https://printingfornailssalon.com/website/template-3/images/slide-1.jpg",
+  "page": "https://printingfornailssalon.com/website/template-3/",
+  "w": 1400,
+  "h": 656
+ },
+ {
+  "file": "066.jpg",
+  "img": "https://printingfornailssalon.com/website/template-3/images/slide-2.jpg",
+  "page": "https://printingfornailssalon.com/website/template-3/",
+  "w": 1400,
+  "h": 656
+ },
+ {
+  "file": "067.jpg",
+  "img": "https://printingfornailssalon.com/website/template-3/images/home.png",
+  "page": "https://printingfornailssalon.com/website/template-3/",
+  "w": 1000,
+  "h": 898
+ },
+ {
+  "file": "068.jpg",
+  "img": "https://printingfornailssalon.com/website/template-3/images/banner-small02.jpg",
+  "page": "https://printingfornailssalon.com/website/template-3/",
+  "w": 500,
+  "h": 500
+ },
+ {
+  "file": "069.jpg",
+  "img": "https://printingfornailssalon.com/website/template-3/images/banner-small01.jpg",
+  "page": "https://printingfornailssalon.com/website/template-3/",
+  "w": 500,
+  "h": 500
+ },
+ {
+  "file": "070.jpg",
+  "img": "https://printingfornailssalon.com/website/template-4/images/1.jpg",
+  "page": "https://printingfornailssalon.com/website/template-4/",
+  "w": 1000,
+  "h": 563
+ },
+ {
+  "file": "071.jpg",
+  "img": "https://printingfornailssalon.com/website/template-4/images/2.jpg",
+  "page": "https://printingfornailssalon.com/website/template-4/",
+  "w": 1000,
+  "h": 563
+ },
+ {
+  "file": "072.jpg",
+  "img": "https://printingfornailssalon.com/website/template-4/images/3.jpg",
+  "page": "https://printingfornailssalon.com/website/template-4/",
+  "w": 1000,
+  "h": 563
+ }
+]
